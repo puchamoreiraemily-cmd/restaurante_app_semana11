@@ -1,0 +1,26 @@
+[
+    {
+        "codigo": "2121",
+        "nombre": "PANCETA",
+        "precio": 8.0
+    
+    },
+    {
+        "codigo": "1313",
+        "nombre": "TANYI MOREIRA",
+        "precio": 3.0
+       
+    },
+    {
+        "codigo": "1313",
+        "nombre": "CARNE ASADA",
+        "precio": 4.0
+      
+    },
+    {
+        "codigo": "1414",
+        "nombre": "COSTILLA BBQ",
+        "precio": 9.0
+       
+    }
+]

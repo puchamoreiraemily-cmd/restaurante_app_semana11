@@ -1,0 +1,67 @@
+
+---
+
+# Restaurante App
+
+**Estudiante:** Emily Silvana Pucha Moreira
+
+**Materia:** Programación Orientada a Objetos / Estructuras de Datos
+
+## ¿De qué trata el proyecto?
+
+`Restaurante App` es una aplicación interactiva por consola desarrollada en Python para gestionar los productos y usuarios de un restaurante directamente en memoria.
+
+El objetivo principal es aplicar los principios de la Programación Orientada a Objetos (POO) y demostrar cómo usar de manera organizada y justificada las estructuras de datos nativas de Python (`list`, `tuple`, `dict` y `set`), manteniendo cada responsabilidad en su lugar: los modelos para los datos, el servicio para la lógica y la interfaz para la interacción.
+
+---
+
+## Estructura del proyecto
+
+```text
+restaurante_app/
+├── modelos/
+│   ├── __init__.py
+│   ├── producto.py
+│   └── usuario.py
+├── servicios/
+│   ├── __init__.py
+│   └── restaurante.py
+└── main.py
+
+```
+
+---
+
+## ¿Cómo está organizado el código?
+
+* **`modelos/producto.py`**: Define la clase `Producto` con sus datos principales (código, nombre, categoría y precio).
+* **`modelos/usuario.py`**: Define la clase `Usuario` para registrar a los clientes o personal (identificación, nombre y correo).
+* **`servicios/restaurante.py`**: Es el "cerebro" del sistema. La clase `Restaurante` administra las listas y hace todo el trabajo pesado: registrar, buscar, actualizar, eliminar y listar tanto productos como usuarios.
+* **`main.py`**: Se encarga únicamente de mostrar el menú en pantalla, capturar lo que escribe el usuario y evitar que el programa se cierre si se ingresa un dato incorrecto.
+
+---
+
+## ¿Dónde y por qué se usó cada estructura de datos?
+
+* **Listas (`list`)**: Se usan en `Restaurante` (`self.productos` y `self.usuarios`) porque necesitamos colecciones dinámicas que permitan agregar (`append`), quitar (`remove`) y modificar elementos a medida que la aplicación se ejecuta.
+* **Tuplas (`tuple`)**: Se usan en `main.py` (`OPCIONES_MENU`) para definir el menú. Al ser inmutables, nos aseguran que las opciones no cambien accidentalmente durante la ejecución.
+* **Diccionarios (`dict`)**: Se usan en `main.py` (`DESCRIPCION_OPCIONES`) para asociar rápidamente cada opción numérica con su texto correspondiente, facilitando la lectura del código.
+* **Conjuntos (`set`)**: Se usan en el método `obtener_categorias_unicas()` para extraer la lista de categorías registradas sin que se repita ninguna.
+
+---
+
+## ¿Cómo ejecutar el programa?
+
+1. Abre tu terminal en la carpeta principal del proyecto (`restaurante_app`).
+2. Corre el siguiente comando:
+
+```bash
+python main.py
+
+```
+
+---
+
+## Reflexión personal
+
+Elegir la estructura de datos adecuada cambia por completo la calidad del código. Usar una lista cuando necesitas modificar datos, una tupla cuando buscas estabilidad, un diccionario para relacionar información o un conjunto para limpiar duplicados no solo hace que el programa consuma menos recursos, sino que evita escribir código innecesario. Aprender a combinar estas herramientas con POO permite crear proyectos mucho más limpios, ordenados y fáciles de mantener a futuro.
